@@ -1,0 +1,293 @@
+/* Responsive Design for Quiz App */
+
+/* Mobile First Approach */
+* {
+     box-sizing: border-box;
+}
+
+/* Base styles for mobile */
+.container {
+     padding-left: 15px;
+     padding-right: 15px;
+}
+
+/* Navbar responsive improvements */
+.navbar-brand {
+     font-size: 1.1rem;
+}
+
+@media (max-width: 576px) {
+     .navbar-brand {
+          font-size: 1rem;
+     }
+
+     .navbar-nav .nav-link {
+          padding: 0.5rem 0;
+          text-align: center;
+     }
+
+     .dropdown-menu {
+          position: static !important;
+          float: none;
+          width: 100%;
+          margin-top: 0;
+          background-color: rgba(0, 0, 0, 0.1);
+          border: none;
+          border-radius: 0;
+          box-shadow: none;
+     }
+}
+
+/* Auth forms responsive */
+.auth-container {
+     padding: 1rem;
+}
+
+@media (max-width: 768px) {
+     .auth-container .col-md-6 {
+          padding: 0 10px;
+     }
+
+     .card {
+          margin: 0 5px;
+     }
+
+     .card-body {
+          padding: 1.5rem !important;
+     }
+}
+
+@media (max-width: 576px) {
+     .card-body {
+          padding: 1rem !important;
+     }
+
+     .btn {
+          padding: 0.75rem 1rem;
+          font-size: 0.9rem;
+     }
+
+     .form-control {
+          font-size: 16px;
+          /* Prevents zoom on iOS */
+     }
+}
+
+/* Quiz content responsive */
+.quiz-container {
+     padding: 1rem;
+     max-width: 100%;
+}
+
+@media (max-width: 768px) {
+     .app-title {
+          font-size: 1.8rem !important;
+          text-align: center;
+          margin-bottom: 1rem;
+     }
+
+     .quiz-container h2 {
+          font-size: 1.5rem;
+     }
+}
+
+@media (max-width: 576px) {
+     .app-title {
+          font-size: 1.5rem !important;
+     }
+
+     .quiz-container {
+          padding: 0.5rem;
+     }
+}
+
+/* Question component responsive */
+.question-card {
+     max-width: 100%;
+     margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+     .question-card {
+          margin: 0 10px;
+     }
+
+     .question-card .card-body {
+          padding: 1.5rem;
+     }
+}
+
+@media (max-width: 576px) {
+     .question-card .card-body {
+          padding: 1rem;
+     }
+
+     .question-text {
+          font-size: 1rem;
+          line-height: 1.4;
+     }
+
+     .form-check {
+          margin-bottom: 0.75rem;
+     }
+
+     .form-check-label {
+          font-size: 0.9rem;
+          line-height: 1.3;
+     }
+}
+
+/* Score component responsive */
+.score-card {
+     max-width: 500px;
+     margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+     .score-card {
+          margin: 0 15px;
+          max-width: none;
+     }
+}
+
+@media (max-width: 576px) {
+     .score-card .display-4 {
+          font-size: 2.5rem;
+     }
+
+     .score-card .h3 {
+          font-size: 1.5rem;
+     }
+
+     .progress {
+          height: 15px !important;
+     }
+}
+
+/* Profile component responsive */
+.profile-container {
+     padding: 1rem;
+}
+
+@media (max-width: 768px) {
+
+     .profile-container .col-md-4,
+     .profile-container .col-md-8 {
+          text-align: center;
+          margin-bottom: 1rem;
+     }
+
+     .profile-avatar {
+          width: 60px !important;
+          height: 60px !important;
+          font-size: 1.5rem !important;
+     }
+}
+
+@media (max-width: 576px) {
+     .profile-container .card-body {
+          padding: 1rem !important;
+     }
+
+     .table-responsive {
+          font-size: 0.85rem;
+     }
+
+     .profile-stats .col-md-4 {
+          margin-bottom: 0.5rem;
+     }
+}
+
+/* Footer responsive */
+@media (max-width: 768px) {
+
+     .footer-content .col-md-6,
+     .footer-content .col-md-3 {
+          text-align: center;
+          margin-bottom: 1rem;
+     }
+
+     .footer-links {
+          justify-content: center;
+     }
+}
+
+@media (max-width: 576px) {
+     .footer-content {
+          font-size: 0.85rem;
+     }
+
+     .footer-content h5,
+     .footer-content h6 {
+          font-size: 1rem;
+     }
+}
+
+/* General responsive utilities */
+.text-responsive {
+     word-wrap: break-word;
+     overflow-wrap: break-word;
+}
+
+@media (max-width: 576px) {
+     .btn-lg {
+          padding: 0.75rem 1.5rem;
+          font-size: 1rem;
+     }
+
+     .display-4 {
+          font-size: 2rem;
+     }
+
+     .h1,
+     h1 {
+          font-size: 1.75rem;
+     }
+
+     .h2,
+     h2 {
+          font-size: 1.5rem;
+     }
+
+     .h3,
+     h3 {
+          font-size: 1.25rem;
+     }
+}
+
+/* Landscape orientation for mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+     .min-vh-100 {
+          min-height: auto;
+     }
+
+     .navbar {
+          padding: 0.25rem 0;
+     }
+
+     .app-title {
+          font-size: 1.25rem !important;
+          margin-bottom: 0.5rem;
+     }
+
+     .card-body {
+          padding: 1rem !important;
+     }
+}
+
+/* Touch-friendly buttons */
+@media (pointer: coarse) {
+     .btn {
+          min-height: 44px;
+          min-width: 44px;
+     }
+
+     .form-check-input {
+          width: 1.25em;
+          height: 1.25em;
+     }
+
+     .dropdown-item {
+          padding: 0.75rem 1rem;
+     }
+}

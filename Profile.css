@@ -1,0 +1,195 @@
+/* Profile Component Styles */
+
+.profile-image-container {
+     transition: transform 0.3s ease;
+}
+
+.profile-image-container:hover {
+     transform: scale(1.02);
+}
+
+.profile-image {
+     transition: all 0.3s ease;
+     cursor: pointer;
+}
+
+.profile-image:hover {
+     transform: scale(1.05);
+     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
+}
+
+.image-upload-btn {
+     transition: all 0.3s ease;
+}
+
+.image-upload-btn:hover {
+     transform: scale(1.1);
+}
+
+.image-upload-btn .btn {
+     box-shadow: 0 2px 8px rgba(13, 110, 253, 0.3);
+     transition: all 0.3s ease;
+}
+
+.image-upload-btn .btn:hover {
+     box-shadow: 0 4px 15px rgba(13, 110, 253, 0.5);
+     transform: translateY(-1px);
+}
+
+/* Profile Image Preview in Edit Mode */
+.profile-image-preview {
+     transition: all 0.3s ease;
+}
+
+.profile-image-preview:hover {
+     transform: scale(1.05);
+}
+
+/* Upload Progress Overlay */
+.profile-image-container .spinner-border {
+     background: rgba(255, 255, 255, 0.9);
+     border-radius: 50%;
+     padding: 10px;
+}
+
+/* Navbar Profile Image */
+.navbar .rounded-circle {
+     transition: all 0.3s ease;
+}
+
+.navbar .rounded-circle:hover {
+     transform: scale(1.1);
+     box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+/* Profile Stats Cards */
+.profile-stats .card {
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-stats .card:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Upload Drag and Drop Styles */
+.image-upload-area {
+     border: 2px dashed #dee2e6;
+     border-radius: 10px;
+     padding: 2rem;
+     text-align: center;
+     transition: all 0.3s ease;
+     cursor: pointer;
+}
+
+.image-upload-area:hover {
+     border-color: #0d6efd;
+     background-color: rgba(13, 110, 253, 0.05);
+}
+
+.image-upload-area.dragover {
+     border-color: #0d6efd;
+     background-color: rgba(13, 110, 253, 0.1);
+     transform: scale(1.02);
+}
+
+/* Profile Image Animations */
+@keyframes profileImageLoad {
+     from {
+          opacity: 0;
+          transform: scale(0.8);
+     }
+
+     to {
+          opacity: 1;
+          transform: scale(1);
+     }
+}
+
+.profile-image {
+     animation: profileImageLoad 0.5s ease-out;
+}
+
+/* Remove Button Styles */
+.btn-danger.rounded-circle {
+     transition: all 0.3s ease;
+}
+
+.btn-danger.rounded-circle:hover {
+     transform: scale(1.1);
+     box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+     .profile-image-container img,
+     .profile-image-container .profile-avatar {
+          width: 100px !important;
+          height: 100px !important;
+          font-size: 2.5rem !important;
+     }
+
+     .image-upload-btn {
+          bottom: 0px !important;
+          right: 0px !important;
+     }
+
+     .profile-image-preview img,
+     .profile-image-preview .bg-secondary {
+          width: 60px !important;
+          height: 60px !important;
+          font-size: 1.5rem !important;
+     }
+}
+
+@media (max-width: 576px) {
+     .profile-image-container {
+          margin-bottom: 1rem;
+     }
+
+     .d-flex.align-items-center.gap-3 {
+          flex-direction: column !important;
+          gap: 1rem !important;
+     }
+
+     .profile-image-preview {
+          margin-bottom: 1rem;
+     }
+}
+
+/* Loading States */
+.uploading .profile-image {
+     opacity: 0.7;
+     pointer-events: none;
+}
+
+.uploading .image-upload-btn {
+     pointer-events: none;
+     opacity: 0.5;
+}
+
+/* Success Animation */
+@keyframes successPulse {
+     0% {
+          transform: scale(1);
+     }
+
+     50% {
+          transform: scale(1.05);
+     }
+
+     100% {
+          transform: scale(1);
+     }
+}
+
+.upload-success {
+     animation: successPulse 0.6s ease-in-out;
+}
+
+/* Error States */
+.upload-error {
+     border-color: #dc3545 !important;
+     box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25) !important;
+}
